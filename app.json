@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "FocusTimerNative",
-    "slug": "FocusTimerNative",
+    "slug": "focustimer",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -13,17 +13,25 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.barbarslxs.focustimer"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.barbarslxs.focustimer"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "d1caae8b-4d3c-4253-9838-3d65ec9f17c3"
+      }
+    },
+    "owner": "barbarslxs-organization"
   }
 }

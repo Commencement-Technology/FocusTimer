@@ -30,7 +30,7 @@ Focus Timer is a modern, minimalist productivity application built with **React 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/FocusTimerNative.git
+   git clone https://github.com/barbarslx/FocusTimerNative.git
    cd FocusTimerNative
    ```
 
